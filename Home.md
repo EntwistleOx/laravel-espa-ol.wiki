@@ -5,8 +5,8 @@ $| php artisan vendor:publish --tag=lang
 
 En el archivo config/app.php, modificar:
 
-'locale' => 'en',
+'locale' => 'en'
 
 Por:
 
-'locale'  => 'es',
+'locale'  => 'es'
